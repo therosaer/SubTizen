@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.1
+
+### Added
+- A contents list at the top of the README.
+
+### Changed
+- `tools/package.sh` builds the `.wgt` (and lists it) with Python's `zipfile` when `zip` or `unzip` is not installed, instead of failing; a stock Windows Git Bash has neither.
+
+### Fixed
+- Clicking (or pressing Enter on) a card in the **Favorites** row on Home did nothing: the row was never bound to the card handler. Every home row is now bound from the DOM, so a new row cannot be missed the same way.
+
 ## 1.2
 
 ### Added

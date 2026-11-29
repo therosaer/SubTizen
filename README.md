@@ -19,6 +19,22 @@ A 10-foot music client driven entirely by the remote control. Talks to any
 Subsonic-compatible server — Navidrome, Airsonic, Gonic, Subsonic — and renders an
 Apple Music–style interface with synced lyrics.
 
+## Contents
+
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Screens](#screens)
+- [Build](#build)
+- [Install on the TV](#install-on-the-tv)
+- [Project layout](#project-layout)
+- [Package identity](#package-identity)
+- [AirPlay (optional)](#airplay-optional)
+- [Remote control](#remote-control)
+- [Tizen 2.4 constraints](#tizen-24-constraints)
+- [Security notes](#security-notes)
+- [Known gaps](#known-gaps)
+- [License](#license)
+
 ## Screenshots
 
 | Home (dark) | Home (light) |
@@ -82,7 +98,7 @@ tools/package.sh     builds dist/SubTizen.wgt
 Tizen requires the package id to be **exactly 10 alphanumeric characters**, so
 `config.xml` uses `SubTizen01` as `tizen:application/@package` and
 `SubTizen01.SubTizen` as the application id. The widget `version` is bumped for each
-release; the current release is `1.2`.
+release; the current release is `1.2.1`.
 
 ## Build
 
